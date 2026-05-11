@@ -1,0 +1,322 @@
+[
+  {
+    "mi_id": 2063,
+    "id": 2063,
+    "mi_name": "Anesthetics & Neuromuscular Blocking",
+    "mi_url": "/category/medicine/6568/anesthetics-neuromuscular-blocking",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6568,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6568/6568-Anesthetics-Neuromuscular-Blocking-kd3l7w.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjU2OFwvNjU2OC1BbmVzdGhldGljcy1OZXVyb211c2N1bGFyLUJsb2NraW5nLWtkM2w3dy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Anesthetics & Neuromuscular Blocking.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1818,
+    "id": 1818,
+    "mi_name": "Antimicrobial",
+    "mi_url": "/category/medicine/6323/antimicrobial",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6323,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6323/6323-Antimicrobial-dzbm8h.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjMyM1wvNjMyMy1BbnRpbWljcm9iaWFsLWR6Ym04aC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Antimicrobial.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2083,
+    "id": 2083,
+    "mi_name": "Cardiovascular System",
+    "mi_url": "/category/medicine/6588/cardiovascular-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6588,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6588/6588-Cerebrovascular-System-r7r5ij.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjU4OFwvNjU4OC1DZXJlYnJvdmFzY3VsYXItU3lzdGVtLXI3cjVpai5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Cerebrovascular System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2343,
+    "id": 2343,
+    "mi_name": "Musculoskeletal Systems",
+    "mi_url": "/category/medicine/6848/musculoskeletal-systems",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6848,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6848/6848-Musculoskeletal-Systems-p1ar8y.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjg0OFwvNjg0OC1NdXNjdWxvc2tlbGV0YWwtU3lzdGVtcy1wMWFyOHkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNSwiaGVpZ2h0IjozNSwiZml0Ijoib3V0c2lkZSJ9fX0=",
+        "title": "Musculoskeletal Systems.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2361,
+    "id": 2361,
+    "mi_name": "Chemotherapy & Immunosuppressants",
+    "mi_url": "/category/medicine/6866/chemotherapy-immunosuppressants",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6866,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6866/6866-Chemotherapy-Immunosuppressants-mlwf3u.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjg2NlwvNjg2Ni1DaGVtb3RoZXJhcHktSW1tdW5vc3VwcHJlc3NhbnRzLW1sd2YzdS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Chemotherapy & Immunosuppressants.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2376,
+    "id": 2376,
+    "mi_name": "E.N.T Preparations",
+    "mi_url": "/category/medicine/6881/ent-preparations",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6881,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6881/6881-E-mcyd84.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjg4MVwvNjg4MS1FLW1jeWQ4NC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "E.N.T Preparations.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1876,
+    "id": 1876,
+    "mi_name": "Allergy & Immune System",
+    "mi_url": "/category/medicine/6381/allergy-immune-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6381,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6381/6381-Allergy-Immune-System-f41dnk.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjM4MVwvNjM4MS1BbGxlcmd5LUltbXVuZS1TeXN0ZW0tZjQxZG5rLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUsImhlaWdodCI6MzUsImZpdCI6Im91dHNpZGUifX19",
+        "title": "Allergy & Immune System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2396,
+    "id": 2396,
+    "mi_name": "Eye Preparations",
+    "mi_url": "/category/medicine/6901/eye-preparations",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6901,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6901/6901-Eye-Preparations-hvebim.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjkwMVwvNjkwMS1FeWUtUHJlcGFyYXRpb25zLWh2ZWJpbS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Eye Preparations.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2151,
+    "id": 2151,
+    "mi_name": "Analgesic & Antipyretic",
+    "mi_url": "/category/medicine/6656/analgesic-antipyretic",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6656,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6656/6656-Analgesic-Antipyretic-qdtwct.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjY1NlwvNjY1Ni1BbmFsZ2VzaWMtQW50aXB5cmV0aWMtcWR0d2N0LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUsImhlaWdodCI6MzUsImZpdCI6Im91dHNpZGUifX19",
+        "title": "Analgesic & Antipyretic.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1899,
+    "id": 1899,
+    "mi_name": "Genitourinary System",
+    "mi_url": "/category/medicine/6404/genitourinary-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6404,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6404/6404-Genitourinary-System-k754jl.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjQwNFwvNjQwNC1HZW5pdG91cmluYXJ5LVN5c3RlbS1rNzU0amwucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNSwiaGVpZ2h0IjozNSwiZml0Ijoib3V0c2lkZSJ9fX0=",
+        "title": "Genitourinary System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2159,
+    "id": 2159,
+    "mi_name": "Dermatological Preparations",
+    "mi_url": "/category/medicine/6664/dermatological-preparations",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6664,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6664/6664-Dermatological-Preparations-qgn4vf.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjY2NFwvNjY2NC1EZXJtYXRvbG9naWNhbC1QcmVwYXJhdGlvbnMtcWduNHZmLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUsImhlaWdodCI6MzUsImZpdCI6Im91dHNpZGUifX19",
+        "title": "Dermatological Preparations.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2432,
+    "id": 2432,
+    "mi_name": "Anemia & Other Blood Disorders",
+    "mi_url": "/category/medicine/6937/anemia-other-blood-disorders",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6937,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6937/6937-Anemia-Other-Blood-Disorders-p4an5o.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjkzN1wvNjkzNy1BbmVtaWEtT3RoZXItQmxvb2QtRGlzb3JkZXJzLXA0YW41by5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Anemia & Other Blood Disorders.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1923,
+    "id": 1923,
+    "mi_name": "Respiratory System",
+    "mi_url": "/category/medicine/6428/respiratory-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6428,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6428/6428-Respiratory-System-63n5l3.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjQyOFwvNjQyOC1SZXNwaXJhdG9yeS1TeXN0ZW0tNjNuNWwzLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUsImhlaWdodCI6MzUsImZpdCI6Im91dHNpZGUifX19",
+        "title": "Respiratory System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2444,
+    "id": 2444,
+    "mi_name": "Miscellaneous",
+    "mi_url": "/category/medicine/6949/miscellaneous",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6949,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6949/6949-Miscellaneous-9fjh3c.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjk0OVwvNjk0OS1NaXNjZWxsYW5lb3VzLTlmamgzYy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Miscellaneous.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1948,
+    "id": 1948,
+    "mi_name": "Bone Formation & Disorders",
+    "mi_url": "/category/medicine/6453/bone-formation-disorders",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6453,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6453/6453-_0090_bone-foramation-and-disorders-6ppqc8.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjQ1M1wvNjQ1My1fMDA5MF9ib25lLWZvcmFtYXRpb24tYW5kLWRpc29yZGVycy02cHBxYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNSwiaGVpZ2h0IjozNSwiZml0Ijoib3V0c2lkZSJ9fX0=",
+        "title": "_0090_bone-foramation-and-disorders.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2468,
+    "id": 2468,
+    "mi_name": "Cerebrovascular System",
+    "mi_url": "/category/medicine/6973/cerebrovascular-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6973,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6973/6973-Cerebrovascular-System-0fv0jp.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjk3M1wvNjk3My1DZXJlYnJvdmFzY3VsYXItU3lzdGVtLTBmdjBqcC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Cerebrovascular System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 1965,
+    "id": 1965,
+    "mi_name": "Gastrointestinal System",
+    "mi_url": "/category/medicine/6470/gastrointestinal-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6470,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6470/6470-Gastrointestinal-System-zmwor6.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjQ3MFwvNjQ3MC1HYXN0cm9pbnRlc3RpbmFsLVN5c3RlbS16bXdvcjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNSwiaGVpZ2h0IjozNSwiZml0Ijoib3V0c2lkZSJ9fX0=",
+        "title": "Gastrointestinal System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2234,
+    "id": 2234,
+    "mi_name": "Endocrine & Metabolic System",
+    "mi_url": "/category/medicine/6739/endocrine-metabolic-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6739,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6739/6739-Endocrine-Metabolic-System-uesuuv.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjczOVwvNjczOS1FbmRvY3JpbmUtTWV0YWJvbGljLVN5c3RlbS11ZXN1dXYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNSwiaGVpZ2h0IjozNSwiZml0Ijoib3V0c2lkZSJ9fX0=",
+        "title": "Endocrine & Metabolic System.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2025,
+    "id": 2025,
+    "mi_name": "Vitamin, Mineral & Nutritional Deficiency",
+    "mi_url": "/category/medicine/6530/vitamin-mineral-nutritional-deficiency",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6530,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6530/6530-Vitamin-Mineral-wis0y9.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjUzMFwvNjUzMC1WaXRhbWluLU1pbmVyYWwtd2lzMHk5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUsImhlaWdodCI6MzUsImZpdCI6Im91dHNpZGUifX19",
+        "title": "Vitamin,Mineral.png"
+      }
+    ]
+  },
+  {
+    "mi_id": 2281,
+    "id": 2281,
+    "mi_name": "Central Nervous System",
+    "mi_url": "/category/medicine/6786/central-nervous-system",
+    "mi_weight": 0,
+    "mi_has_child": 1,
+    "mi_cat_id": 6786,
+    "attachedFiles_mi_logo": [
+      {
+        "s3key": "Taxonomy-t_banner/6786/6786-Central-Nervous-System-wrkydu.png",
+        "src": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJUYXhvbm9teS10X2Jhbm5lclwvNjc4NlwvNjc4Ni1DZW50cmFsLU5lcnZvdXMtU3lzdGVtLXdya3lkdS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjM1LCJoZWlnaHQiOjM1LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+        "title": "Central Nervous System.png"
+      }
+    ]
+  }
+]
